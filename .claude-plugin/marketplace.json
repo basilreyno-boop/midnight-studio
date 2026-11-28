@@ -1,0 +1,5 @@
+{
+  "name": "studio-mods",
+  "owner": { "name": "basilreyno-boop" },
+  "plugins": [{ "name": "midnight-studio", "source": "./", "description": "Ten animated themes for the Claude desktop app, switched with /vibe, plus a live Studio pane" }]
+}

@@ -1,0 +1,1 @@
+{ "name": "midnight-studio", "version": "0.3.0", "description": "Ten animated themes for the Claude desktop app, switched with /vibe, plus a live pane of your prompts and tool calls", "types": "./types/index.d.ts" }
